@@ -26,7 +26,7 @@ const wrongTexts = [
 ];
 
 const realImages = [
-  ""https://static.nationalgeographicbrasil.com/files/styles/image_3200/public/01-domesticated-dog.webp?w=760&h=507"",
+  "https://static.nationalgeographicbrasil.com/files/styles/image_3200/public/01-domesticated-dog.webp?w=760&h=507",
   "https://wallpapers.com/images/featured/imagens-de-paisagens-a3hr6gk3xfx36dyg.jpg",
   "https://edb931018340aeb3dd4b37a7e6ef7c9a.cdn.bubble.io/f1705877853915x211770192702206660/pe%C3%A7as.para.motores.jpg",
   "https://mundobrink.com/blog/wp-content/uploads/2016/03/TDHA.jpg",

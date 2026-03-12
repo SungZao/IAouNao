@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Is it AI or Not?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU -->
+  <div id="menu" class="screen active">
+    <h1 class="animated-title">Is it AI or not?</h1>
+
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+    <button onclick="transitionTo('game')">Jogar</button>
+    <button onclick="showScreen('howTo')">Como Jogar</button>
+    <button onclick="showScreen('sobre')">Sobre</button>
+  </div>
+
+  <!-- JOGO -->
+  <div id="game" class="screen">
+    <div id="score-display">0</div>
+    <h2>Qual imagem é feita por IA?</h2>
+
+    <div class="image-container">
+      <img src="1.jpg" class="zoomable" onclick="selectImage(1)">
+      <img src="2.jpg" class="zoomable" onclick="selectImage(2)">
+    </div>
+
+    <p id="result"></p>
+
+    <button onclick="showScreen('menu')">Voltar</button>
+  </div>
+
+  <!-- COMO JOGAR -->
+  <div id="howTo" class="screen">
+    <h2>Como Jogar</h2>
+    <p>
+      Você verá duas imagens. Uma foi criada por IA e a outra é real.
+      Analise os detalhes, dê zoom e escolha qual é a imagem feita por IA.
+      Só há uma rodada por dia!
+    </p>
+    <button onclick="showScreen('menu')">Voltar</button>
+  </div>
+
+  <!-- COMO JOGAR -->
+  <div id="sobre" class="screen">
+    <h2>Feito por Sungzao🤓</h2>
+    <p>
+      Meu discord é: sungzaoo_    Qualquer dúvida pode perguntar la 
+    </p>
+
+    <br>
+
+
+    <button onclick="showScreen('menu')">Voltar</button>
+  </div>
+
+
+
+
+
+
+<div id="impact-text"></div>
+  <div id="transition-overlay"></div>
+  
+  <script src="script.js"></script>
+</body>
+</html>
